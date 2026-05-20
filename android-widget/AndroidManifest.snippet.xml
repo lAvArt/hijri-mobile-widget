@@ -1,0 +1,14 @@
+<!--
+  Paste this <receiver> inside the <application> element of
+  android/app/src/main/AndroidManifest.xml after running `expo prebuild`.
+-->
+<receiver
+    android:name=".widget.HijriWidgetProvider"
+    android:exported="true">
+    <intent-filter>
+        <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+    </intent-filter>
+    <meta-data
+        android:name="android.appwidget.provider"
+        android:resource="@xml/hijri_widget_info" />
+</receiver>

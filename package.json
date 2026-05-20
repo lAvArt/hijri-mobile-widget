@@ -1,0 +1,46 @@
+{
+  "name": "hijri-mobile-widget",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Hijri (Umm al-Qura) calendar home-screen widget for iOS and Android, with an Expo companion app.",
+  "main": "index.ts",
+  "license": "MIT",
+  "author": "lAvArt Studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lAvArt/hijri-mobile-widget.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lAvArt/hijri-mobile-widget/issues"
+  },
+  "homepage": "https://github.com/lAvArt/hijri-mobile-widget#readme",
+  "keywords": [
+    "hijri",
+    "islamic-calendar",
+    "umm-al-qura",
+    "widget",
+    "ios-widget",
+    "android-widget",
+    "widgetkit",
+    "appwidget",
+    "expo",
+    "react-native"
+  ],
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "prebuild": "expo prebuild",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "^52.0.0",
+    "expo-status-bar": "~2.0.0",
+    "react": "18.3.1",
+    "react-native": "0.76.3"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.12",
+    "typescript": "~5.3.3"
+  }
+}
